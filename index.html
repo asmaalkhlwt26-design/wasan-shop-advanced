@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>وسن | متجر ملابس المواليد والأطفال والحريمي</title>
+  <meta name="description" content="متجر وسن في غزة: ملابس مواليد وأطفال وحريمي، اطلبي أونلاين.">
+  <meta name="theme-color" content="#F7F1E3">
+  <link rel="icon" type="image/png" href="images/logo-emblem.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:wght@400;700&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">متجر أونلاين من غزة</p>
+          <h1>ملابس ناعمة للمواليد والأطفال والنساء</h1>
+          <p class="lead">قطع كلاسيكية أنيقة بخامات دافئة. اختاري ما يعجبك، أضيفيه إلى السلة، وأكملي طلبك بخطوات بسيطة.</p>
+          <div class="hero-actions">
+            <a class="btn" href="products.html">تسوّقي الآن</a>
+            <a class="btn btn-outline" href="contact.html">تواصلي معنا</a>
+          </div>
+        </div>
+        <div class="collage">
+          <figure class="c-main"><img src="images/hero-women-knit-set.jpg" alt="طقم تريكو نسائي من مجموعة وسن" width="356" height="415"></figure>
+          <figure class="c-a"><img src="images/hero-baby-panda.jpg" alt="ملابس مواليد بنقشة باندا" width="356" height="415"></figure>
+          <figure class="c-b"><img src="images/hero-baby-mint-knit.jpg" alt="طقم تريكو أخضر للمواليد" width="356" height="415"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="catTitle">
+      <div class="container">
+        <h2 class="section-title" id="catTitle">تسوّقي حسب القسم</h2>
+        <ul class="cats" id="categories">
+          <li class="cats-ph skeleton"></li><li class="cats-ph skeleton"></li><li class="cats-ph skeleton"></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section alt" aria-labelledby="featTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="featTitle">قطع مختارة</h2>
+          <a class="more" href="products.html">عرض كل المنتجات ←</a>
+        </div>
+        <div id="featured"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="whyTitle">
+      <div class="container">
+        <h2 class="section-title" id="whyTitle">لماذا وسن</h2>
+        <div class="features">
+          <article class="feature"><h3>خامات دافئة وناعمة</h3><p>نختار قطعاً مريحة على الجلد، مناسبة لبرد الشتاء وللاستخدام اليومي.</p></article>
+          <article class="feature"><h3>ثلاثة أقسام في متجر واحد</h3><p>مواليد وأطفال وحريمي، فتجدين لعائلتك كلها في مكان واحد.</p></article>
+          <article class="feature"><h3>طلب سهل وتوصيل داخل غزة</h3><p>أنشئي حسابك، أضيفي إلى السلة، وأكملي الطلب. ونؤكّده معك عبر واتساب.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <noscript><p class="noscript">هذا المتجر يحتاج تفعيل JavaScript ليعمل.</p></noscript>
+  <script src="data/products.js"></script>
+  <script>
+    (function () {
+      var s = document.createElement('script');
+      if (location.protocol === 'file:') { s.src = 'js/bundles/home.js'; }
+      else { s.type = 'module'; s.src = 'js/pages/home.js'; }
+      document.body.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

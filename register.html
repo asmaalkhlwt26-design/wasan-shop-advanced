@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حساب جديد | وسن</title>
+  <meta name="description" content="أنشئي حسابك في متجر وسن لإتمام طلباتك بسهولة.">
+  <meta name="theme-color" content="#F7F1E3">
+  <link rel="icon" type="image/png" href="images/logo-emblem.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:wght@400;700&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>إنشاء حساب جديد</h1>
+        <p>خطوة واحدة وتبدئين التسوق.</p>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="container auth-wrap">
+        <form class="form" id="registerForm" novalidate>
+          <h2>حساب جديد</h2>
+          <p class="form-alert" id="formAlert" role="alert"></p>
+          <div class="field">
+            <label for="name">الاسم الكامل</label>
+            <input id="name" name="name" type="text" autocomplete="name" aria-describedby="nameErr">
+            <p class="err" id="nameErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="email">البريد الإلكتروني</label>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailErr" dir="ltr">
+            <p class="err" id="emailErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="phone">رقم الجوال</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phoneErr" dir="ltr" inputmode="tel" placeholder="0593646505">
+            <p class="err" id="phoneErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="password">كلمة المرور</label>
+            <input id="password" name="password" type="password" autocomplete="new-password" aria-describedby="passwordErr">
+            <p class="err" id="passwordErr" role="alert"></p>
+          </div>
+          <p class="hint">٨ خانات على الأقل، وتحتوي على حروف إنجليزية وأرقام.</p>
+          <div class="field">
+            <label for="confirm">تأكيد كلمة المرور</label>
+            <input id="confirm" name="confirm" type="password" autocomplete="new-password" aria-describedby="confirmErr">
+            <p class="err" id="confirmErr" role="alert"></p>
+          </div>
+          <label class="check"><input type="checkbox" id="showPass"> إظهار كلمة المرور</label>
+          <button class="btn btn-big" type="submit">إنشاء الحساب</button>
+          <p class="auth-switch">لديك حساب؟ <a href="login.html">سجّلي الدخول</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <noscript><p class="noscript">هذا المتجر يحتاج تفعيل JavaScript ليعمل.</p></noscript>
+  <script src="data/products.js"></script>
+  <script>
+    (function () {
+      var s = document.createElement('script');
+      if (location.protocol === 'file:') { s.src = 'js/bundles/register.js'; }
+      else { s.type = 'module'; s.src = 'js/pages/register.js'; }
+      document.body.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

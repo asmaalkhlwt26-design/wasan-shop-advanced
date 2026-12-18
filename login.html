@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تسجيل الدخول | وسن</title>
+  <meta name="description" content="سجّلي دخولك إلى حسابك في متجر وسن.">
+  <meta name="theme-color" content="#F7F1E3">
+  <link rel="icon" type="image/png" href="images/logo-emblem.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:wght@400;700&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>تسجيل الدخول</h1>
+        <p>أهلاً بعودتك إلى وسن.</p>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="container auth-wrap">
+        <form class="form" id="loginForm" novalidate>
+          <h2>تسجيل الدخول</h2>
+          <p class="form-alert" id="formAlert" role="alert"></p>
+          <div class="field">
+            <label for="email">البريد الإلكتروني</label>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailErr" dir="ltr">
+            <p class="err" id="emailErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="password">كلمة المرور</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" aria-describedby="passwordErr" data-rule="loginPassword">
+            <p class="err" id="passwordErr" role="alert"></p>
+          </div>
+          <label class="check"><input type="checkbox" id="showPass"> إظهار كلمة المرور</label>
+          <button class="btn btn-big" type="submit">تسجيل الدخول</button>
+          <p class="auth-switch">ليس لديك حساب؟ <a href="register.html">أنشئي حساباً جديداً</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <noscript><p class="noscript">هذا المتجر يحتاج تفعيل JavaScript ليعمل.</p></noscript>
+  <script src="data/products.js"></script>
+  <script>
+    (function () {
+      var s = document.createElement('script');
+      if (location.protocol === 'file:') { s.src = 'js/bundles/login.js'; }
+      else { s.type = 'module'; s.src = 'js/pages/login.js'; }
+      document.body.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

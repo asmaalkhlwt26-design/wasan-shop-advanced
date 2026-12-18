@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المنتجات | وسن</title>
+  <meta name="description" content="تصفّحي ملابس المواليد والأطفال والحريمي في متجر وسن، وابحثي بالاسم أو صفّي ورتّبي حسب السعر.">
+  <meta name="theme-color" content="#F7F1E3">
+  <link rel="icon" type="image/png" href="images/logo-emblem.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:wght@400;700&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="products">
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>المنتجات</h1>
+        <p>ابحثي بالاسم، اختاري القسم، ورتّبي حسب السعر.</p>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="container">
+        <div class="toolbar">
+          <form id="searchForm" class="search" role="search">
+            <label for="search" class="sr-only">ابحثي عن منتج بالاسم</label>
+            <input id="search" type="search" placeholder="ابحثي عن منتج بالاسم…" autocomplete="off">
+          </form>
+          <div class="chips" role="group" aria-label="تصفية حسب القسم">
+            <button class="chip" type="button" data-cat="all" aria-pressed="true">الكل</button>
+            <button class="chip" type="button" data-cat="baby" aria-pressed="false">مواليد</button>
+            <button class="chip" type="button" data-cat="kids" aria-pressed="false">أطفال</button>
+            <button class="chip" type="button" data-cat="women" aria-pressed="false">حريمي</button>
+          </div>
+          <div class="sort">
+            <label for="sort">الترتيب</label>
+            <select id="sort">
+              <option value="default">الافتراضي</option>
+              <option value="price-asc">السعر: من الأقل إلى الأعلى</option>
+              <option value="price-desc">السعر: من الأعلى إلى الأقل</option>
+            </select>
+          </div>
+        </div>
+        <p class="count" id="count" aria-live="polite"></p>
+
+        <div id="status"></div>
+        <ul class="products" id="grid" hidden></ul>
+
+        <div class="empty" id="noResults" hidden>
+          <h2>لا توجد نتائج</h2>
+          <p id="noResultsText"></p>
+          <button class="btn" type="button" id="resetFilters">عرض كل المنتجات</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <noscript><p class="noscript">هذا المتجر يحتاج تفعيل JavaScript ليعمل.</p></noscript>
+  <script src="data/products.js"></script>
+  <script>
+    (function () {
+      var s = document.createElement('script');
+      if (location.protocol === 'file:') { s.src = 'js/bundles/products.js'; }
+      else { s.type = 'module'; s.src = 'js/pages/products.js'; }
+      document.body.appendChild(s);
+    })();
+  </script>
+</body>
+</html>
